@@ -1,0 +1,43 @@
+{
+  "name": "task-cost-estimator",
+  "version": "0.1.0",
+  "description": "AI-powered task cost and time estimator for coding agents",
+  "type": "module",
+  "homepage": "https://github.com/359392475-blue-sky/task-cost-estimator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/359392475-blue-sky/task-cost-estimator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/359392475-blue-sky/task-cost-estimator/issues"
+  },
+  "bin": {
+    "tce": "./bin/tce.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "cost-estimator",
+    "token",
+    "claude",
+    "openai",
+    "vibe-coding"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@aws-crypto/sha256-js": "^5.2.0",
+    "@aws-sdk/credential-provider-node": "^3.972.30",
+    "@smithy/signature-v4": "^5.3.13",
+    "undici": "^8.0.2"
+  }
+}

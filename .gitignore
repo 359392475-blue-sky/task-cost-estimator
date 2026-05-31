@@ -1,0 +1,17 @@
+node_modules/
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+
+coverage/
+.nyc_output/
+
+dist/
+build/
+
+.tce/
+*.log
